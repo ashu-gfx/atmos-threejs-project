@@ -1,0 +1,1 @@
+npm install @react-three/drei@^9.32.4 @react-three/fiber@^8.8.7 @react-three/postprocessing@^2.7.0 @types/three@^0.149.0 postprocessing@^6.29.3

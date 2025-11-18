@@ -1,0 +1,24 @@
+{
+  "name": "r3f-loading-animations",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.32.4",
+    "@react-three/fiber": "^8.8.7",
+    "@react-three/postprocessing": "^2.7.0",
+    "@types/three": "^0.149.0",
+    "gsap": "^3.13.0",
+    "lamina": "^1.1.23",
+    "postprocessing": "^6.29.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^6.3.5",
+    "yarn": "^1.22.22"
+  }
+}
